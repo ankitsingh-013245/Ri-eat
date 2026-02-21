@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ri-eat Admin — Order Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+    <link href="admin-style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========== LOGIN SCREEN ========== -->
+    <div id="loginScreen">
+        <div class="login-card">
+            <div class="login-logo">
+                <img src="assets/logo.png" alt="Ri-eat">
+                <span class="login-brand">Ri-eat</span>
+            </div>
+            <p class="login-subtitle">Admin Order Dashboard</p>
+
+            <label class="login-label" for="loginPassword">Admin Password</label>
+            <input type="password" class="login-input" id="loginPassword" placeholder="Enter password"
+                autocomplete="current-password">
+            <p class="login-error" id="loginError">Incorrect password. Try again.</p>
+            <button class="login-btn" id="loginBtn">
+                <span class="material-symbols-outlined"
+                    style="vertical-align:middle;font-size:18px;margin-right:6px;">lock_open</span>
+                Sign In
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== ADMIN APP ========== -->
+    <div id="adminApp">
+
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="header-brand">
+                <img src="assets/logo.png" alt="Ri-eat" class="header-logo">
+                <span class="header-title">Ri-eat</span>
+                <span class="header-pill">Admin</span>
+            </div>
+
+            <div class="header-actions">
+                <span class="last-updated">
+                    Last updated: <span id="lastUpdated">—</span>
+                </span>
+                <span class="new-order-badge" id="newOrderBadge">0 new</span>
+                <button class="header-btn" id="refreshBtn">
+                    <span class="material-symbols-outlined">refresh</span>
+                    Refresh
+                </button>
+                <button class="header-btn" id="settingsBtn">
+                    <span class="material-symbols-outlined">settings</span>
+                    Settings
+                </button>
+                <button class="header-btn btn-logout" id="logoutBtn">
+                    <span class="material-symbols-outlined">logout</span>
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-card">
+                <div class="stat-icon yellow">
+                    <span class="material-symbols-outlined">receipt_long</span>
+                </div>
+                <div>
+                    <div class="stat-value" id="statsTotal">0</div>
+                    <div class="stat-label">Total Orders</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <span class="material-symbols-outlined">currency_rupee</span>
+                </div>
+                <div>
+                    <div class="stat-value" id="statsRevenue">₹0</div>
+                    <div class="stat-label">Total Revenue</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">
+                    <span class="material-symbols-outlined">fiber_new</span>
+                </div>
+                <div>
+                    <div class="stat-value" id="statsNew">0</div>
+                    <div class="stat-label">New Orders</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange">
+                    <span class="material-symbols-outlined">check_circle</span>
+                </div>
+                <div>
+                    <div class="stat-value" id="statsFulfilled">0</div>
+                    <div class="stat-label">Fulfilled</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+
+            <!-- Setup Banner (shown when URL not configured) -->
+            <div class="setup-banner" id="setupBanner" style="display:none;">
+                <span class="material-symbols-outlined">info</span>
+                <div>
+                    <h3>One-time Setup Required</h3>
+                    <p>
+                        To receive live orders, deploy the Google Apps Script backend and paste your
+                        Web App URL via <strong>Settings → Configure URL</strong>.
+                        See <a href="SETUP-GUIDE.md" target="_blank">SETUP-GUIDE.md</a> for step-by-step instructions.
+                    </p>
+                </div>
+                <button class="banner-dismiss" id="dismissBanner" aria-label="Dismiss">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+
+            <!-- Toolbar -->
+            <div class="toolbar">
+                <div class="toolbar-left">
+                    <button class="filter-btn active" data-filter="all">All Orders</button>
+                    <button class="filter-btn" data-filter="new">New</button>
+                    <button class="filter-btn" data-filter="seen">Seen</button>
+                    <button class="filter-btn" data-filter="fulfilled">Fulfilled</button>
+                    <div class="search-wrap">
+                        <span class="material-symbols-outlined search-icon">search</span>
+                        <input type="text" class="search-input" id="searchInput" placeholder="Search name or phone…">
+                    </div>
+                </div>
+                <button class="btn-export" id="exportBtn">
+                    <span class="material-symbols-outlined">download</span>
+                    Export CSV
+                </button>
+            </div>
+
+            <!-- Orders Table -->
+            <div class="table-card">
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Time</th>
+                                <th>Customer</th>
+                                <th>Phone</th>
+                                <th>Address</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersTableBody">
+                            <tr class="loading-row">
+                                <td colspan="8">
+                                    <span class="spinner"></span>
+                                    Loading orders…
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+
+    </div><!-- /adminApp -->
+
+    <!-- ========== CONFIG MODAL ========== -->
+    <div class="config-modal-overlay" id="configModal">
+        <div class="config-modal">
+            <h3>
+                <span class="material-symbols-outlined"
+                    style="vertical-align:middle;font-size:20px;margin-right:6px;">link</span>
+                Configure Backend URL
+            </h3>
+            <p>
+                Paste your Google Apps Script Web App URL here. Orders will be read from and written to this endpoint in
+                real-time.
+                See <strong>SETUP-GUIDE.md</strong> for instructions on creating the endpoint.
+            </p>
+            <input type="url" class="config-input" id="configUrl"
+                placeholder="https://script.google.com/macros/s/…/exec">
+            <div class="config-actions">
+                <button class="config-cancel" id="configCancel">Cancel</button>
+                <button class="config-save" id="configSave">Save & Connect</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TOAST ========== -->
+    <div class="admin-toast" id="adminToast">
+        <span class="material-symbols-outlined">notifications_active</span>
+        <div>
+            <div class="toast-text" id="toastText">New Order!</div>
+            <div class="toast-subtext" id="toastSubtext"></div>
+        </div>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+
+</html>

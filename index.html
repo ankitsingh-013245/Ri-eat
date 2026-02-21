@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ri-eat | Premium Clean Snacks</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-icon">
+                    <img src="assets/logo.png" alt="ri-eat logo">
+                </div>
+                <span class="brand-name"><b>Ri-eat</b></span>
+            </div>
+
+            <!-- Hamburger Menu Button -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#why" class="nav-link">Why ri-eat</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#featured" class="nav-link">UPCOMING PRODUCTS</a>
+                <a href="#preorder" class="btn btn-primary">Order Now</a>
+                <button class="nav-cart-btn" id="navCartBtn" aria-label="View cart">
+                    <span class="nav-cart-icon-wrap">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="nav-cart-badge" id="navCartBadge">0</span>
+                    </span>
+                    <span class="nav-cart-label">cart</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <div class="container hero-content">
+
+            <!-- Left Column: Text Content -->
+            <div class="hero-text">
+                <div class="badge">
+                    <span class="pulse-dot"></span>
+                    Now Shipping in Patna
+                </div>
+
+                <h1 class="hero-title">
+                    Pure Clean <span class="text-highlight">Snacks.</span><br>
+                    <span class="text-gradient">No Sugar.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Experience the power of clean, 100% natural ingredients. Handmade in small batches for your premium
+                    fitness journey.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">Order Now</button>
+                    <button class="btn btn-outline btn-large">Learn More</button>
+                </div>
+            </div>
+
+            <!-- Right Column: Product Image -->
+            <div class="hero-image">
+                <div class="image-glow"></div>
+                <img src="assets/cover.png" alt="Premium Snack Product" class="product-image">
+            </div>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges">
+            <div class="container badges-grid">
+                <div class="badge-item">
+                    <span class="material-symbols-outlined">verified_user</span>
+                    Certified Organic
+                </div>
+                <div class="badge-item">
+                    <span class="material-symbols-outlined">eco</span>
+                    Plant Based
+                </div>
+                <div class="badge-item">
+                    <span class="material-symbols-outlined">bolt</span>
+                    High Protein
+                </div>
+                <div class="badge-item">
+                    <span class="material-symbols-outlined">favorite</span>
+                    Keto Friendly
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY SECTION ========== -->
+    <section id="why" class="section section-dark">
+        <div class="container">
+
+            <div class="section-header">
+                <p class="section-subtitle">Transparency first</p>
+                <h2 class="section-title">The ri-eat Standard</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="features-grid">
+
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">do_not_disturb_on</span>
+                    </div>
+                    <h3 class="feature-title">No Added Sugar</h3>
+                    <p class="feature-description">
+                        Sweetened exclusively with natural monk fruit and dates. Zero glucose spikes.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">shield</span>
+                    </div>
+                    <h3 class="feature-title">No Preservatives</h3>
+                    <p class="feature-description">
+                        Advanced vacuum sealing keeps our snacks fresh for 6 months without chemicals.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">nature</span>
+                    </div>
+                    <h3 class="feature-title">100% Natural</h3>
+                    <p class="feature-description">
+                        Whole food ingredients sourced directly from artisanal farms across the country.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <span class="material-symbols-outlined">pan_tool</span>
+                    </div>
+                    <h3 class="feature-title">Handmade</h3>
+                    <p class="feature-description">
+                        Crafted in small batches with love to ensure perfect texture and nutritional density.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORIES SECTION ========== -->
+    <section id="categories" class="section">
+        <div class="container">
+
+            <div class="section-header-flex">
+                <div>
+                    <p class="section-subtitle">Explore our world</p>
+                    <h2 class="section-title">Product Categories</h2>
+                </div>
+                <p class="section-description">
+                    Whether you need a post-workout recovery or a midnight guilt-free snack, we've got you covered.
+                </p>
+            </div>
+
+            <div class="categories-grid">
+
+                <!-- Category 1 -->
+                <div class="category-card">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsi3YUVh5QbDxSl-NA7H25sZM67T8mMMZgN6ZBobPpbsXB_QPa7-n86o1Gnn2XfkD9mdqpMeZOte7hJIwP8VF0Aepw5KuykPmh_quDhDEuQF74zhGaWOSpwdpfRbM6qWpJhyF1H2P5XRkj5gDDWTqOHpciSe7g1OWV-FH2a0sVy9GGF-oYin2Jnl_mpO15MvcTl6ZEKrkz6MCXmEZUhzwxg10WiIGr5eQVaAnqf1ru_GRHl28ajt8YkKzqdFWBntSKE6-eRTLvZk8"
+                        alt="Protein Bars" class="category-image">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <h4 class="category-title">Protein Bars</h4>
+                        <p class="category-link">Shop Now &rarr;</p>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="category-card">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxuB-NBbT9N907ZvxyUs-hQ4kLM6FnIKrkXBKgjzBz-5WstfWXN0j7qMG6RITVadLsvSRsI8qwsRtMITahUk-SfhPR1vUKrnGEmILLP06Z2Did9Ou6xMtzJiSwkXSgXBR0buJWJdIe3fAdZWQMhMuizXTy56fxY0Mg2CuhqMrVDhJocVWMoB6pWQIZYpVWylicKHraW2bOGoc0JsF2_gZgbU2mp1yYsKFTNwjwz0twRCWz1kkM5nQ2_zlbiZEpiH7l-1C1SvcNzcY"
+                        alt="Healthy Ladoo" class="category-image">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <h4 class="category-title">Healthy Ladoo</h4>
+                        <p class="category-link">Shop Now &rarr;</p>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="category-card">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYmYJI8RhrtAVG3-IL9ZEJzO8R7QUZsWmrGuMEZASZA7ChVPXItsXu3jlSZ8y2vYMburBCbg164RmQI_neCFxl6LvElSCbhIOig-WzDssGeLWKkp8fdrMfV3X2etTS4jRDYp54kkConuhbgXP2ltjXBoP6XOOQ9543Htjb-eHwF5AiG0WXP6npDO9wT6Srhshg6gUS7NVfcEDjjiExt7TkpPQ3hc2n4GDfKpPcRPtyBrc9SP5yPFzOidcBIezXfwaI_ddHS-QXqw0"
+                        alt="Sattu Energy Mix" class="category-image">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <h4 class="category-title">Sattu Energy Mix</h4>
+                        <p class="category-link">Shop Now &rarr;</p>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="category-card">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ4m_cVWF7s6K57Z8ej6l23YyTkfO2Fe2UOlxtW6eKL40jeLCIC1C7oxoJr7zS3lbB8IMFECRtkLZLvwgHLCK8rX0E8uTchcUATSJ9SnhxBCYSZFQb3eR8CS1D2-GS3_9lJIFCo3UlTNeZdQiixLOicHxbiRoRIPCteQunUpJHZrIre5goxP8GAECTTcdTEAxEgQ99EbaLNl4sbLQMXHqwMzp6377OcaeAKUiJgJ0FtkI49zgOsJqX3JJvxlvwTLM43SRfZiwpA9Y"
+                        alt="Granola" class="category-image">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <h4 class="category-title">Granola</h4>
+                        <p class="category-link">Shop Now &rarr;</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== UPCOMING PRODUCTS ========== -->
+    <section id="featured" class="section section-dark">
+        <div class="container">
+
+            <div class="products-header">
+                <h2 class="section-title">UPCOMING PRODUCTS</h2>
+                <div class="navigation-arrows">
+                    <button class="arrow-btn">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button class="arrow-btn">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="products-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg-YtCggfM4L_qhBZxcfUvaTjE4U4_I-2oSC_7oi24cQWXCyihsFR2zET0g4SKh_vNaiSmyWAHxMLahrhtAAR3IolrKrpI_Hpye8x5cPP70l8CEmAHsU9E6H7VYB8bp2dF7GgkwOY_ImpIbRYLkjPho6HkJkqON17TV-eFnapML_PUS311WyObx62iRN6ss3kH1r8gheo_q4ViBAdkolZXPa9HBgB_N8WNXgqwxuO0X7zMpVEIhAMf2cr2ejMzyCQepy1UB9xSHZg"
+                            alt="Choco Crunch Bar" class="product-image">
+                        <span class="product-badge">Top Rated</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-details">
+                            <h3 class="product-name">Jaggery Protein Bar</h3>
+                            <p class="product-specs">20g Protein &bull; Zero Added Sugar</p>
+                        </div>
+                        <p class="product-price">&#8377;299</p>
+                    </div>
+                    <button class="btn btn-add-cart" data-preorder="protein-bar">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        Pre-Order
+                    </button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQx9lBznjGqZn42RcYpsBdz7DuW3SxdzIeH1V4ftIy4x0SpW89lL-hz0ODP64xB-cp7cXpwyZFV1G-p6kg0N9MNiCARkiV8Evmx_h5o-o5dC05vXwJmOmLv4xF5l1F8VuEA_8QvDqse2QMYkrVv23Knz8U7PeivUvKcOCG-MoOP0CkxPVG63jQhXBB1dDQ8KUyGZZqiluhtfFbh81Yy6agtc_z-QYStgt6vUU88kl0IQxYSW3W90RTB0h2yYzUd0Gy1sW66nqT81A"
+                            alt="Almond Jaggery Ladoo" class="product-image">
+                        <span class="product-badge">Organic</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-details">
+                            <h3 class="product-name">Almond Jaggery Ladoo</h3>
+                            <p class="product-specs">Rich in Fiber &bull; Heart Healthy</p>
+                        </div>
+                        <p class="product-price">&#8377;449</p>
+                    </div>
+                    <button class="btn btn-add-cart" data-preorder="almond-ladoo">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        Pre-Order
+                    </button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXAgT5oi-y_pA6OugNKpuYhl8wrLqC7oBU3vCx5KI0Es0MljH1-JkVTzkb9iA735Lg2NFyjBY6xAD_qop5XCYtmKtmcoKT-mIvmjnMyOre8mTti1o8Jdpv7vdmqxfJeDPFFRyN7rydewGsqUTEjV0Y5JVDoVqnizra0B3Wa_sZtJa827pQQ0m-jwA_0n9ypMFdgPxQmv9YHe3f991v0omtAla2J4K7ZOlLJ0jaLvM-2CHZfsRv69uUwRcSyk-edb1vptA9Za_LjHQ"
+                            alt="Berry Nutty Granola" class="product-image">
+                        <span class="product-badge">Limited</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-details">
+                            <h3 class="product-name">Berry Nutty Granola</h3>
+                            <p class="product-specs">Anti-oxidant Rich &bull; Superfoods</p>
+                        </div>
+                        <p class="product-price">&#8377;599</p>
+                    </div>
+                    <button class="btn btn-add-cart" data-preorder="berry-granola">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        Pre-Order
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRE-ORDER SECTION ========== -->
+    <section id="preorder" class="section section-cta">
+        <div class="container cta-grid">
+
+            <!-- Left Column: CTA Text -->
+            <div class="cta-content">
+                <span class="limited-badge">Limited Batch #001</span>
+                <h2 class="cta-title">
+                    Don't Miss<br>
+                    The First<br>
+                    <span class="fade-text">taste.</span>
+                </h2>
+                <p class="cta-description">
+                    We only produce 500 units per month to ensure peak freshness and quality.
+                    Secure your spot in the clean eating revolution.
+                </p>
+                <div class="waitlist-info">
+                    <div class="user-avatars">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbjsfqF3Jkyh7rtPvdGA-9Bf5SItoR9Uzv4U046G3aulyu4FiRF10iQFAmcIROVpFIqaXZ9decmnbLCjdTk79y1wDfJl7MbQlw5s47MGASV6HK5WKSyPy0DlsFqzP_nAvh39biUhAFSn3e5KE0cW8hRsfUggaWRH_8dnGWx9IGTbSC6Uzgd4s_ffUBKVOYM_wMcOMg0M_bvp903I1y_aHFZHi8oE-HS8D2niu169iHu09sN2wYRc0nuVAuQIENMknJ3lnB0phqUlw"
+                            alt="User" class="avatar">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJZsC0ZySyqs0Fz51nERfdc4BxW-2McZCgXNB4C-oVD-A9SSfGdeNCD77zWAeQGdugYRDNI1Peq-A1gCyjIn8rE2UX8TbI_o5Bxc3zCjAnYy1jLNVBFPkgiLuq3OlH8Vu-s0OTiJBX1YTyYNER0yqWubMzR-cnOXjaY3BbCWWSygstDak5pnd0Cz0FWWYB-ZmEGB-De05_455COpfEgYgg4IvjwjnvJ56euosFiTuJ8YXeQlK0WA3lY2VpcuYqdCiHHIOfPWq_F1Y"
+                            alt="User" class="avatar">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJXKjNrRE5N4FHucYtOvrfTqJECXXqOWXwBO2tCmN_Hse56HXDrBFQWa80DnjNjJtVylkdRbIqYc1pZ9ork9Yhgrat9d0EXdiyFO0LkY2xsClFPNodbHzogSrUxuksTqzTpM99tn3JxTNIsmG2ahXrEglW9UwA9TYepNtz2Ov5OTwMFne78YbJNGsWE3FuIGcdIoupTAQfn6vansxlrhpdGnEhvT-qaE23gD6M6k2W8mJH5kTiw7WVkkesDt8UJUwADRddu_BiDOI"
+                            alt="User" class="avatar">
+                    </div>
+                    <p class="waitlist-count">1.2k+ People on the Waitlist</p>
+                </div>
+            </div>
+
+            <!-- Right Column: Order Form -->
+            <div class="order-form-wrapper">
+                <div class="form-glow"></div>
+                <form class="order-form">
+
+                    <h3 class="cart-title" style="color: aliceblue; margin-bottom: 1rem;">Your Cart</h3>
+
+                    <!-- Cart Items Display -->
+                    <div class="cart-items" id="cartItemsDisplay">
+                        <p class="empty-cart-message" style="color: #94a3b8; text-align: center; padding: 2rem;">
+                            Your cart is empty. Click on any category to add products!
+                        </p>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="cart-summary" id="cartSummary" style="display: none;">
+                        <div class="summary-row">
+                            <span style="color: aliceblue;">Subtotal:</span>
+                            <span style="color: aliceblue;" id="cartSubtotal">&#8377;0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span style="color: #94a3b8; font-size: 0.9rem;">Delivery:</span>
+                            <span style="color: #94a3b8; font-size: 0.9rem;">FREE</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span style="color: var(--color-primary); font-weight: 700;">Total:</span>
+                            <span style="color: var(--color-primary); font-weight: 700; font-size: 1.25rem;"
+                                id="cartTotal">&#8377;0</span>
+                        </div>
+                    </div>
+
+                    <div id="customerInfoSection" style="display: none;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" style="color: aliceblue;">Full Name</label>
+                                <input type="text" class="form-input" id="customerName" placeholder="John Doe">
+                                <span class="field-error" id="errorCustomerName">Please enter your full name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" style="color: aliceblue;">Phone Number</label>
+                                <input type="tel" class="form-input" id="customerPhone" value="+91" maxlength="13"
+                                    placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+                                <span class="field-error" id="errorCustomerPhone">Please enter a valid 10-digit
+                                    number.</span>
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label class="form-label" style="color: aliceblue;">Delivery Address</label>
+                            <textarea class="form-input form-textarea" id="customerAddress"
+                                placeholder="House no., Street, Area, City, State &mdash; PIN code" rows="3"></textarea>
+                            <span class="field-error" id="errorCustomerAddress">Please enter your delivery
+                                address.</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn btn-submit" id="confirmOrderBtn" style="display: none;">
+                        Confirm Order Now
+                    </button>
+
+                    <p class="form-note">Secure checkout &bull; No payment required today</p>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== ORDER SUCCESS POPUP ========== -->
+    <div class="order-success-overlay" id="orderSuccessOverlay"></div>
+    <div class="order-success-popup" id="orderSuccessPopup">
+        <div class="success-icon-ring">
+            <div class="success-checkmark">
+                <svg viewBox="0 0 52 52" class="success-svg">
+                    <circle class="success-circle" cx="26" cy="26" r="25" fill="none" />
+                    <path class="success-check" fill="none" d="M14 26 l9 9 l15 -18" />
+                </svg>
+            </div>
+        </div>
+        <h2 class="success-title">Order Placed Successfully!</h2>
+        <p class="success-subtitle">Thank you! Our team will contact you shortly to confirm your order.</p>
+        <div class="success-actions">
+            <button class="success-btn-invoice" id="successDownloadInvoiceBtn">
+                <span class="material-symbols-outlined">download</span>
+                Download Invoice
+            </button>
+            <button class="success-btn-close" id="successCloseBtn">
+                <span class="material-symbols-outlined">close</span>
+                Close
+            </button>
+        </div>
+    </div>
+
+    <!-- ========== ORDER INVOICE MODAL ========== -->
+    <div class="invoice-modal" id="invoiceModal">
+        <div class="invoice-modal-overlay" id="invoiceModalOverlay"></div>
+        <div class="invoice-wrapper">
+
+            <!-- Invoice Content (printable area) -->
+            <div class="invoice-box" id="invoiceContent">
+
+                <!-- Invoice Header -->
+                <div class="invoice-header">
+                    <div class="invoice-brand">
+                        <img src="assets/logo.png" alt="Ri-eat Logo" class="invoice-logo">
+                        <div>
+                            <h2 class="invoice-brand-name">Ri-eat</h2>
+                            <p class="invoice-brand-tagline">Premium Clean Snacks</p>
+                        </div>
+                    </div>
+                    <div class="invoice-meta">
+                        <h3 class="invoice-title">ORDER CONFIRMED</h3>
+                        <p class="invoice-id" id="invoiceOrderId">Order #RI-000001</p>
+                        <p class="invoice-date" id="invoiceDate"></p>
+                    </div>
+                </div>
+
+                <div class="invoice-divider"></div>
+
+                <!-- Customer Info -->
+                <div class="invoice-customer">
+                    <div class="invoice-section-label">BILL TO</div>
+                    <p class="invoice-customer-name" id="invoiceCustomerName"></p>
+                    <p class="invoice-customer-phone" id="invoiceCustomerPhone"></p>
+                    <p class="invoice-customer-location" id="invoiceCustomerAddress">Bihar, Patna</p>
+                </div>
+
+                <div class="invoice-divider"></div>
+
+                <!-- Items Table -->
+                <table class="invoice-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                            <th>Qty</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody id="invoiceItemsBody"></tbody>
+                </table>
+
+                <div class="invoice-divider"></div>
+
+                <!-- Totals -->
+                <div class="invoice-totals">
+                    <div class="invoice-total-row">
+                        <span>Subtotal</span>
+                        <span id="invoiceSubtotal">&#8377;0</span>
+                    </div>
+                    <div class="invoice-total-row">
+                        <span>Delivery</span>
+                        <span class="invoice-free">FREE</span>
+                    </div>
+                    <div class="invoice-total-row invoice-grand-total">
+                        <span>Grand Total</span>
+                        <span id="invoiceGrandTotal">&#8377;0</span>
+                    </div>
+                </div>
+
+                <div class="invoice-divider"></div>
+
+                <!-- Footer Note -->
+                <div class="invoice-footer-note">
+                    <span class="material-symbols-outlined">verified</span>
+                    <p>No payment required today. Our team will contact you to confirm your order.</p>
+                </div>
+                <p class="invoice-thank-you">Thank you for choosing Ri-eat! Ã°Å¸ÅÂ¿</p>
+            </div>
+
+            <!-- Action Buttons (outside printable area) -->
+            <div class="invoice-actions" id="invoiceActions">
+                <button class="invoice-btn-download" id="invoiceDownloadBtn">
+                    <span class="material-symbols-outlined">download</span>
+                    Download Invoice
+                </button>
+                <button class="invoice-btn-close" id="invoiceCloseBtn">
+                    <span class="material-symbols-outlined">close</span>
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== TOAST NOTIFICATION ========== -->
+    <div class="toast-notification" id="toastNotification">
+        <span class="material-symbols-outlined">shopping_cart</span>
+        <span>Please add items to your cart first!</span>
+    </div>
+
+    <!-- ========== PRODUCT MODAL ========== -->
+    <div class="modal" id="productModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+
+            <div class="modal-body">
+                <!-- Left: Image Carousel -->
+                <div class="modal-image-section">
+                    <button class="carousel-btn carousel-prev">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <div class="carousel-container">
+                        <img id="modalProductImage" src="" alt="Product" class="modal-product-image">
+                    </div>
+                    <button class="carousel-btn carousel-next">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                    <div class="carousel-indicators" id="carouselIndicators"></div>
+                </div>
+
+                <!-- Right: Product Details -->
+                <div class="modal-details-section">
+                    <span class="modal-badge" id="modalBadge">Organic</span>
+                    <h2 class="modal-product-title" id="modalProductTitle">Product Name</h2>
+                    <p class="modal-product-specs" id="modalProductSpecs">Product specifications</p>
+
+                    <div class="modal-price-section">
+                        <span class="modal-price" id="modalPrice">&#8377;299</span>
+                        <span class="modal-price-unit">per unit</span>
+                    </div>
+
+                    <div class="modal-description" id="modalDescription"></div>
+
+                    <div class="modal-quantity-section">
+                        <label class="quantity-label">Quantity:</label>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn" id="decreaseQty">
+                                <span class="material-symbols-outlined">remove</span>
+                            </button>
+                            <input type="number" class="quantity-display" id="modalQuantity" value="1" min="1" readonly>
+                            <button class="quantity-btn" id="increaseQty">
+                                <span class="material-symbols-outlined">add</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-add-to-cart" id="addToCartBtn">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        Add to Cart - &#8377;<span id="modalTotalPrice">299</span>
+                    </button>
+
+                    <div class="modal-features">
+                        <div class="feature-item">
+                            <span class="material-symbols-outlined">verified_user</span>
+                            <span>100% Natural</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="material-symbols-outlined">eco</span>
+                            <span>No Preservatives</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="material-symbols-outlined">bolt</span>
+                            <span>High Protein</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Brand Column -->
+                <div class="footer-column">
+                    <div class="footer-brand">
+                        <div class="logo-icon">
+                            <img src="assets/logo.png" alt="ri-eat logo">
+                        </div>
+                        <span class="brand-name">Ri-eat</span>
+                    </div>
+                    <p class="footer-description">
+                        Revolutionizing the way you snack with transparency, taste, and truth. Join the movement.
+                    </p>
+                </div>
+
+                <!-- Navigation Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li>hello@ri-eat.com</li>
+                        <li>+91 6299917902</li>
+                        <li>Bihar, Patna</li>
+                    </ul>
+                </div>
+
+                <!-- Social Column -->
+                <div class="footer-column">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">
+                            <span class="material-symbols-outlined">public</span>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <span class="material-symbols-outlined">photo_camera</span>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <span class="material-symbols-outlined">play_circle</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2024 Ri-eat snacks. all rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ========== PRE-ORDER POPUP FLOW ========== -->
+
+    <!-- Step 1: Launch Confirmation -->
+    <div class="po-overlay" id="poStep1" role="dialog" aria-modal="true">
+        <div class="po-card po-card-sm">
+            <div class="po-rocket">&#128640;</div>
+            <h2 class="po-title">Coming Soon!</h2>
+            <p class="po-body">This product has not launched yet.<br>Would you like to <strong>book your order in
+                    advance</strong>?</p>
+            <div class="po-btn-row">
+                <button class="po-btn po-btn-yes" id="poYesBtn">Yes, Book It!</button>
+                <button class="po-btn po-btn-no" id="poNoBtn">No, Thanks</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Step 2: Product Details -->
+    <div class="po-overlay" id="poStep2" role="dialog" aria-modal="true">
+        <div class="po-card">
+            <button class="po-back" id="poBackBtn" aria-label="Go back">
+                <span class="material-symbols-outlined">arrow_back_ios</span> Back
+            </button>
+            <img class="po-product-img" id="poProductImg" src="" alt="Product">
+            <span class="po-product-badge" id="poProductBadge">Upcoming</span>
+            <h2 class="po-title" id="poProductName">Product</h2>
+            <p class="po-body" id="poProductDesc">Description</p>
+            <p class="po-price" id="poProductPrice">&#8377;0</p>
+            <button class="po-btn po-btn-confirm" id="poConfirmBtn">
+                <span class="material-symbols-outlined">task_alt</span>
+                Confirm Your Pre-Order
+            </button>
+        </div>
+    </div>
+
+    <!-- Step 3: Success -->
+    <div class="po-overlay" id="poStep3" role="dialog" aria-modal="true">
+        <div class="po-card po-card-sm po-success-card">
+            <div class="po-success-ring" id="poSuccessRing">
+                <svg class="po-success-svg" viewBox="0 0 52 52">
+                    <circle class="po-success-circle" cx="26" cy="26" r="24" fill="none" />
+                    <path class="po-success-check" fill="none" d="M14 27 l8 8 l16 -18" />
+                </svg>
+            </div>
+            <h2 class="po-title">Pre-Order Confirmed! &#127881;</h2>
+            <p class="po-body">Your slot is reserved.<br><span class="po-note">Our team will contact you within
+                    <strong>24 hours</strong>.</span></p>
+            <button class="po-btn po-btn-done" id="poDoneBtn">Done</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
